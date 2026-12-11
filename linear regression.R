@@ -1,6 +1,6 @@
 #Importing the data
-housing_train=read.csv("C:/Users/Namdeo/Downloads/Additional Datasets/Additional Datasets/housing_train.csv",stringsAsFactors = F)
-housing_test=read.csv("C:/Users/Namdeo/Downloads/Additional Datasets/Additional Datasets/housing_test.csv",stringsAsFactors = F)
+housing_train=read.csv("C:/Users/housing_train.csv",stringsAsFactors = F)
+housing_test=read.csv("C:/Users/housing_test.csv",stringsAsFactors = F)
 
 library(dplyr)
 #Take a glimpse at the data  
